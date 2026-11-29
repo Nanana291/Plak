@@ -994,5 +994,11 @@
     "GameId": 103928732848630,
     "FallbackName": "[CH2] Wrap 1M Presents To Escape",
     "Status": "Available"
+  },
+  {
+    "Id": "snipe-for-animals",
+    "GameId": 134649509355224,
+    "FallbackName": "Snipe For Animals",
+    "Status": "Available"
   }
 ]
