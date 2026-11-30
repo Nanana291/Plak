@@ -1030,5 +1030,11 @@
     "GameId": 139613881315988,
     "FallbackName": "Zombie Castle Defense",
     "Status": "Available"
+  },
+  {
+    "Id": "fight-999999-noobs",
+    "GameId": 121482018726795,
+    "FallbackName": "FIGHT 999999 NOOBS",
+    "Status": "Available"
   }
 ]
