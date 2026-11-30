@@ -1024,5 +1024,11 @@
     "GameId": 132638777097541,
     "FallbackName": "Clean The Stadium",
     "Status": "Available"
+  },
+  {
+    "Id": "zombie-castle-defense",
+    "GameId": 139613881315988,
+    "FallbackName": "Zombie Castle Defense",
+    "Status": "Available"
   }
 ]
