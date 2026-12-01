@@ -1036,5 +1036,11 @@
     "GameId": 121482018726795,
     "FallbackName": "FIGHT 999999 NOOBS",
     "Status": "Available"
+  },
+  {
+    "Id": "sell-fish-to-survive-winter",
+    "GameId": 70581891162118,
+    "FallbackName": "[NEW] Sell Fish to Survive Winter",
+    "Status": "Available"
   }
 ]
