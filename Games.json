@@ -1054,5 +1054,11 @@
     "GameId": 135213262003668,
     "FallbackName": "Grow Wings!",
     "Status": "Available"
+  },
+  {
+    "Id": "defeat-anime-rng",
+    "GameId": 92606991708989,
+    "FallbackName": "Defeat Anime RNG",
+    "Status": "Available"
   }
 ]
