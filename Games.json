@@ -1060,5 +1060,11 @@
     "GameId": 92606991708989,
     "FallbackName": "Defeat Anime RNG",
     "Status": "Available"
+  },
+  {
+    "Id": "pixel-zombie-arena",
+    "GameId": 133429828096108,
+    "FallbackName": "Pixel Zombie Arena",
+    "Status": "Available"
   }
 ]
