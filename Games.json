@@ -1078,5 +1078,11 @@
     "GameId": 83797409483112,
     "FallbackName": "Golf For Animals",
     "Status": "Available"
+  },
+  {
+    "Id": "super-power-training-simulator",
+    "GameId": 2202352383,
+    "FallbackName": "Super Power Training Simulator",
+    "Status": "Available"
   }
 ]
