@@ -1066,5 +1066,11 @@
     "GameId": 133429828096108,
     "FallbackName": "Pixel Zombie Arena",
     "Status": "Available"
+  },
+  {
+    "Id": "anime-nexus-rng",
+    "GameId": 85829558919037,
+    "FallbackName": "Anime Nexus RNG",
+    "Status": "Available"
   }
 ]
