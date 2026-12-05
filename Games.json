@@ -1102,5 +1102,11 @@
     "GameId": 76827275723724,
     "FallbackName": "[UPD] Build a Bank",
     "Status": "Available"
+  },
+  {
+    "Id": "create-swords",
+    "GameId": 93453899201090,
+    "FallbackName": "Create Swords!",
+    "Status": "Available"
   }
 ]
