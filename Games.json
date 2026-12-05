@@ -1108,5 +1108,11 @@
     "GameId": 93453899201090,
     "FallbackName": "Create Swords!",
     "Status": "Available"
+  },
+  {
+    "Id": "hideout",
+    "GameId": 126585979330205,
+    "FallbackName": "Hideout",
+    "Status": "Available"
   }
 ]
