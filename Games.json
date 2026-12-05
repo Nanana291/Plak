@@ -1114,5 +1114,11 @@
     "GameId": 126585979330205,
     "FallbackName": "Hideout",
     "Status": "Available"
+  },
+  {
+    "Id": "build-an-ai",
+    "GameId": 125668991074299,
+    "FallbackName": "Build an AI",
+    "Status": "Available"
   }
 ]
