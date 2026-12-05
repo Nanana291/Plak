@@ -1090,5 +1090,11 @@
     "GameId": 115862955981341,
     "FallbackName": "Road to Area 51",
     "Status": "Available"
+  },
+  {
+    "Id": "plus-one-heat-a-knife",
+    "GameId": 91619100760084,
+    "FallbackName": "[W3] +1 Heat a Knife",
+    "Status": "Available"
   }
 ]
