@@ -1096,5 +1096,11 @@
     "GameId": 91619100760084,
     "FallbackName": "[W3] +1 Heat a Knife",
     "Status": "Available"
+  },
+  {
+    "Id": "build-a-bank",
+    "GameId": 76827275723724,
+    "FallbackName": "[UPD] Build a Bank",
+    "Status": "Available"
   }
 ]
