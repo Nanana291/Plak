@@ -1150,5 +1150,11 @@
     "GameId": 134954408729617,
     "FallbackName": "[snow] Basketball Duels",
     "Status": "Available"
+  },
+  {
+    "Id": "ragdoll-mma-club",
+    "GameId": 130651619661025,
+    "FallbackName": "Ragdoll MMA Club",
+    "Status": "Available"
   }
 ]
