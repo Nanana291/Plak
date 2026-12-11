@@ -1144,5 +1144,11 @@
     "GameId": 99925503388128,
     "FallbackName": "Fishing Master",
     "Status": "Available"
+  },
+  {
+    "Id": "basketball-duels",
+    "GameId": 134954408729617,
+    "FallbackName": "[snow] Basketball Duels",
+    "Status": "Available"
   }
 ]
