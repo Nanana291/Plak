@@ -1120,5 +1120,29 @@
     "GameId": 125668991074299,
     "FallbackName": "Build an AI",
     "Status": "Available"
+  },
+  {
+    "Id": "drill-to-earths-core",
+    "GameId": 101906032112547,
+    "FallbackName": "Drill to Earth's Core",
+    "Status": "Available"
+  },
+  {
+    "Id": "heavyweight-fishing",
+    "GameId": 98502499119821,
+    "FallbackName": "Heavyweight Fishing",
+    "Status": "Available"
+  },
+  {
+    "Id": "slap-volleyball",
+    "GameId": 129047269843989,
+    "FallbackName": "Slap Volleyball!",
+    "Status": "Available"
+  },
+  {
+    "Id": "fishing-master",
+    "GameId": 99925503388128,
+    "FallbackName": "Fishing Master",
+    "Status": "Available"
   }
 ]
