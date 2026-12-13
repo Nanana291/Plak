@@ -1168,5 +1168,11 @@
     "GameId": 119794779241962,
     "FallbackName": "Anime Pixel Defense",
     "Status": "Available"
+  },
+  {
+    "Id": "one-block-horror-guns",
+    "GameId": 130857390392655,
+    "FallbackName": "One Block Horror [GUNS]",
+    "Status": "Available"
   }
 ]
