@@ -1174,5 +1174,11 @@
     "GameId": 130857390392655,
     "FallbackName": "One Block Horror [GUNS]",
     "Status": "Available"
+  },
+  {
+    "Id": "fix-the-planet",
+    "GameId": 122657140658813,
+    "FallbackName": "Fix the Planet",
+    "Status": "Available"
   }
 ]
