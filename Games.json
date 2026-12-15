@@ -1186,5 +1186,11 @@
     "GameId": 115914101861407,
     "FallbackName": "Musket Defender",
     "Status": "Available"
+  },
+  {
+    "Id": "grow-a-fruit-to-fight",
+    "GameId": 88406859108552,
+    "FallbackName": "Grow a Fruit to Fight!",
+    "Status": "Available"
   }
 ]
