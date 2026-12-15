@@ -1180,5 +1180,11 @@
     "GameId": 122657140658813,
     "FallbackName": "Fix the Planet",
     "Status": "Available"
+  },
+  {
+    "Id": "musket-defender",
+    "GameId": 115914101861407,
+    "FallbackName": "Musket Defender",
+    "Status": "Available"
   }
 ]
