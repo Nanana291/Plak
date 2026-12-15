@@ -1192,5 +1192,11 @@
     "GameId": 88406859108552,
     "FallbackName": "Grow a Fruit to Fight!",
     "Status": "Available"
+  },
+  {
+    "Id": "ascendia-online",
+    "GameId": 99739404483021,
+    "FallbackName": "Ascendia Online",
+    "Status": "Available"
   }
 ]
