@@ -1198,5 +1198,11 @@
     "GameId": 99739404483021,
     "FallbackName": "Ascendia Online",
     "Status": "Available"
+  },
+  {
+    "Id": "tale-of-cultivation",
+    "GameId": 132149821832641,
+    "FallbackName": "Tale of Cultivation",
+    "Status": "Available"
   }
 ]
