@@ -1204,5 +1204,17 @@
     "GameId": 132149821832641,
     "FallbackName": "Tale of Cultivation",
     "Status": "Available"
+  },
+  {
+    "Id": "fated-realms",
+    "GameId": 94585002408436,
+    "FallbackName": "[BETA] Fated Realms",
+    "Status": "Available"
+  },
+  {
+    "Id": "cross-country",
+    "GameId": 89144409092527,
+    "FallbackName": "Cross Country",
+    "Status": "Available"
   }
 ]
