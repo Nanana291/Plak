@@ -1222,5 +1222,23 @@
     "GameId": 99574895096922,
     "FallbackName": "FBI Raid Defense",
     "Status": "Available"
+  },
+  {
+    "Id": "street-life-remastered",
+    "GameId": 71600459831333,
+    "FallbackName": "Street Life Remastered",
+    "Status": "Available"
+  },
+  {
+    "Id": "urban-reload",
+    "GameId": 84448037861644,
+    "FallbackName": "Urban Reload",
+    "Status": "Available"
+  },
+  {
+    "Id": "hoodside",
+    "GameId": 121821824337864,
+    "FallbackName": "Hoodside",
+    "Status": "Available"
   }
 ]
