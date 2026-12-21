@@ -1240,5 +1240,11 @@
     "GameId": 121821824337864,
     "FallbackName": "Hoodside",
     "Status": "Available"
+  },
+  {
+    "Id": "austerity",
+    "GameId": 138857780930989,
+    "FallbackName": "Austerity",
+    "Status": "Available"
   }
 ]
