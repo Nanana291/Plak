@@ -1246,5 +1246,11 @@
     "GameId": 138857780930989,
     "FallbackName": "Austerity",
     "Status": "Available"
+  },
+  {
+    "Id": "jailbird",
+    "GameId": 14772802900,
+    "FallbackName": "Jailbird",
+    "Status": "Available"
   }
 ]
