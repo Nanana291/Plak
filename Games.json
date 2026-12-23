@@ -1252,5 +1252,23 @@
     "GameId": 14772802900,
     "FallbackName": "Jailbird",
     "Status": "Available"
+  },
+  {
+    "Id": "bloxstrike",
+    "GameId": 114234929420007,
+    "FallbackName": "BloxStrike",
+    "Status": "Available"
+  },
+  {
+    "Id": "coverfall",
+    "GameId": 136402012039736,
+    "FallbackName": "Coverfall",
+    "Status": "Available"
+  },
+  {
+    "Id": "defusal",
+    "GameId": 79393329652220,
+    "FallbackName": "Defusal",
+    "Status": "Available"
   }
 ]
