@@ -1288,5 +1288,11 @@
     "GameId": 114933900009778,
     "FallbackName": "OpenCraft",
     "Status": "Available"
+  },
+  {
+    "Id": "ninja-civilization",
+    "GameId": 136461034864876,
+    "FallbackName": "Ninja Civilization",
+    "Status": "Available"
   }
 ]
