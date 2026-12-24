@@ -1270,5 +1270,23 @@
     "GameId": 79393329652220,
     "FallbackName": "Defusal",
     "Status": "Available"
+  },
+  {
+    "Id": "dragon-ball-rage",
+    "GameId": 71315343,
+    "FallbackName": "Dragon Ball Rage",
+    "Status": "Available"
+  },
+  {
+    "Id": "ragdoll-prison",
+    "GameId": 92528719214375,
+    "FallbackName": "Ragdoll Prison",
+    "Status": "Available"
+  },
+  {
+    "Id": "opencraft",
+    "GameId": 114933900009778,
+    "FallbackName": "OpenCraft",
+    "Status": "Available"
   }
 ]
