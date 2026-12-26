@@ -1294,5 +1294,41 @@
     "GameId": 136461034864876,
     "FallbackName": "Ninja Civilization",
     "Status": "Available"
+  },
+  {
+    "Id": "four-blues",
+    "GameId": 17288077662,
+    "FallbackName": "Four Blues",
+    "Status": "Available"
+  },
+  {
+    "Id": "be-a-boxing-legend",
+    "GameId": 100300201120418,
+    "FallbackName": "Be a Boxing Legend",
+    "Status": "Available"
+  },
+  {
+    "Id": "superhero-sim",
+    "GameId": 126076748899817,
+    "FallbackName": "Superhero Sim",
+    "Status": "Available"
+  },
+  {
+    "Id": "knife-for-animals",
+    "GameId": 103535523451445,
+    "FallbackName": "Knife For Animals",
+    "Status": "Available"
+  },
+  {
+    "Id": "heaven-incremental",
+    "GameId": 90511332275365,
+    "FallbackName": "Heaven Incremental",
+    "Status": "Available"
+  },
+  {
+    "Id": "siege-a-kingdom",
+    "GameId": 106246892239234,
+    "FallbackName": "Siege A Kingdom",
+    "Status": "Available"
   }
 ]
