@@ -1330,5 +1330,23 @@
     "GameId": 106246892239234,
     "FallbackName": "Siege A Kingdom",
     "Status": "Available"
+  },
+  {
+    "Id": "creatures-of-sonaria",
+    "GameId": 5233782396,
+    "FallbackName": "Creatures of Sonaria",
+    "Status": "Available"
+  },
+  {
+    "Id": "the-woods",
+    "GameId": 74839905851803,
+    "FallbackName": "The Woods",
+    "Status": "Available"
+  },
+  {
+    "Id": "hog-season",
+    "GameId": 92136881035683,
+    "FallbackName": "Hog Season",
+    "Status": "Available"
   }
 ]
