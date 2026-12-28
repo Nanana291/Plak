@@ -1348,5 +1348,11 @@
     "GameId": 92136881035683,
     "FallbackName": "Hog Season",
     "Status": "Available"
+  },
+  {
+    "Id": "untitled-boxing-game",
+    "GameId": 13621938427,
+    "FallbackName": "Untitled Boxing Game",
+    "Status": "Available"
   }
 ]
