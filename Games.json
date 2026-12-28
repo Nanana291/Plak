@@ -1366,5 +1366,11 @@
     "GameId": 119411665146303,
     "FallbackName": "Snipe For Anime",
     "Status": "Available"
+  },
+  {
+    "Id": "grimoires-era",
+    "GameId": 120299741604934,
+    "FallbackName": "Grimoires Era",
+    "Status": "Available"
   }
 ]
