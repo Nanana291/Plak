@@ -1354,5 +1354,17 @@
     "GameId": 13621938427,
     "FallbackName": "Untitled Boxing Game",
     "Status": "Available"
+  },
+  {
+    "Id": "murder-duels",
+    "GameId": 120851538706364,
+    "FallbackName": "Murder Duels",
+    "Status": "Available"
+  },
+  {
+    "Id": "snipe-for-anime",
+    "GameId": 119411665146303,
+    "FallbackName": "Snipe For Anime",
+    "Status": "Available"
   }
 ]
