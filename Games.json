@@ -1378,5 +1378,11 @@
     "GameId": 98454842475541,
     "FallbackName": "Throw Powers for Superheroes",
     "Status": "Available"
+  },
+  {
+    "Id": "superhero-doomsday-survival",
+    "GameId": 74102227094730,
+    "FallbackName": "Superhero Doomsday Survival",
+    "Status": "Available"
   }
 ]
