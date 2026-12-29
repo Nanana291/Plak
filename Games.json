@@ -1372,5 +1372,11 @@
     "GameId": 120299741604934,
     "FallbackName": "Grimoires Era",
     "Status": "Available"
+  },
+  {
+    "Id": "throw-powers-for-superheroes",
+    "GameId": 98454842475541,
+    "FallbackName": "Throw Powers for Superheroes",
+    "Status": "Available"
   }
 ]
