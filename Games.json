@@ -1384,5 +1384,11 @@
     "GameId": 74102227094730,
     "FallbackName": "Superhero Doomsday Survival",
     "Status": "Available"
+  },
+  {
+    "Id": "destroy-planets-for-powers",
+    "GameId": 77455314188256,
+    "FallbackName": "Destroy Planets for Powers!",
+    "Status": "Available"
   }
 ]
