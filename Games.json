@@ -1390,5 +1390,23 @@
     "GameId": 77455314188256,
     "FallbackName": "Destroy Planets for Powers!",
     "Status": "Available"
+  },
+  {
+    "Id": "rise-piece",
+    "GameId": 116601019173178,
+    "FallbackName": "Rise Piece",
+    "Status": "Available"
+  },
+  {
+    "Id": "plus-one-animal-rampage",
+    "GameId": 91379343125946,
+    "FallbackName": "+1 Animal Rampage",
+    "Status": "Available"
+  },
+  {
+    "Id": "drag-a-zombie-home",
+    "GameId": 110301899020581,
+    "FallbackName": "Drag a Zombie Home",
+    "Status": "Available"
   }
 ]
