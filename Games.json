@@ -1408,5 +1408,11 @@
     "GameId": 110301899020581,
     "FallbackName": "Drag a Zombie Home",
     "Status": "Available"
+  },
+  {
+    "Id": "party-assassin",
+    "GameId": 120086312493728,
+    "FallbackName": "Party Assassin",
+    "Status": "Available"
   }
 ]
