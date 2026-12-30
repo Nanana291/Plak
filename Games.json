@@ -1414,5 +1414,11 @@
     "GameId": 120086312493728,
     "FallbackName": "Party Assassin",
     "Status": "Available"
+  },
+  {
+    "Id": "portal-duels",
+    "GameId": 108468773491142,
+    "FallbackName": "Portal Duels",
+    "Status": "Available"
   }
 ]
