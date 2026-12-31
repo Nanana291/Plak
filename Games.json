@@ -1432,5 +1432,11 @@
     "GameId": 118444069304070,
     "FallbackName": "Mud Fishing",
     "Status": "Available"
+  },
+  {
+    "Id": "trap-and-bait",
+    "GameId": 117957332897543,
+    "FallbackName": "Trap and Bait",
+    "Status": "Available"
   }
 ]
