@@ -1420,5 +1420,11 @@
     "GameId": 108468773491142,
     "FallbackName": "Portal Duels",
     "Status": "Available"
+  },
+  {
+    "Id": "pixel-savannah-animal-survival",
+    "GameId": 125118592015220,
+    "FallbackName": "Pixel Savannah Animal Survival",
+    "Status": "Available"
   }
 ]
