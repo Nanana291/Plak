@@ -1438,5 +1438,11 @@
     "GameId": 117957332897543,
     "FallbackName": "Trap and Bait",
     "Status": "Available"
+  },
+  {
+    "Id": "realistic-boxing",
+    "GameId": 74181772003320,
+    "FallbackName": "Realistic Boxing!",
+    "Status": "Available"
   }
 ]
