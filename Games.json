@@ -1426,5 +1426,11 @@
     "GameId": 125118592015220,
     "FallbackName": "Pixel Savannah Animal Survival",
     "Status": "Available"
+  },
+  {
+    "Id": "mud-fishing",
+    "GameId": 118444069304070,
+    "FallbackName": "Mud Fishing",
+    "Status": "Available"
   }
 ]
