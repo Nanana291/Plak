@@ -1444,5 +1444,11 @@
     "GameId": 74181772003320,
     "FallbackName": "Realistic Boxing!",
     "Status": "Available"
+  },
+  {
+    "Id": "ragdoll-soccer",
+    "GameId": 106931373443671,
+    "FallbackName": "Ragdoll Soccer",
+    "Status": "Available"
   }
 ]
