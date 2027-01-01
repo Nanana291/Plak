@@ -1450,5 +1450,11 @@
     "GameId": 106931373443671,
     "FallbackName": "Ragdoll Soccer",
     "Status": "Available"
+  },
+  {
+    "Id": "sharp-murderers-vs-sheriffs",
+    "GameId": 113506071094099,
+    "FallbackName": "SHARP: Murderers VS Sheriffs",
+    "Status": "Available"
   }
 ]
