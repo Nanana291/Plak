@@ -1456,5 +1456,11 @@
     "GameId": 113506071094099,
     "FallbackName": "SHARP: Murderers VS Sheriffs",
     "Status": "Available"
+  },
+  {
+    "Id": "spear-and-hatch",
+    "GameId": 110001648522881,
+    "FallbackName": "Spear and Hatch",
+    "Status": "Available"
   }
 ]
